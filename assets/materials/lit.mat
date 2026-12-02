@@ -1,0 +1,22 @@
+material {
+    name : PAL_lit,
+    shadingModel : lit,
+    requires : [uv0],
+    parameters : [
+        { type : float4, name : baseColor },
+        { type : float, name : metallic },
+        { type : float, name : roughness },
+        { type : float4, name : emissive },
+        { type : sampler2d, name : normalMap }
+    ]
+}
+fragment {
+    void material(inout MaterialInputs material) {
+        material.normal = texture(materialParams_normalMap, getUV0()).xyz * 2.0 - 1.0;
+        prepareMaterial(material);
+        material.baseColor = materialParams.baseColor;
+        material.metallic = materialParams.metallic;
+        material.roughness = materialParams.roughness;
+        material.emissive = materialParams.emissive;
+    }
+}

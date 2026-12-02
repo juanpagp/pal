@@ -1,0 +1,7 @@
+/.tools/
+/.deps/
+/.xmake/
+/build*/
+/dist*/
+*.obj
+*.mtl

@@ -1,0 +1,1144 @@
+FEngine (64 bits) created at 0x55a5e9f87b60 (threading is enabled)
+FEngine resolved backend: OpenGL
+[AMD], [AMD Radeon RX 6600 (radeonsi, navi23, ACO, DRM 3.64, 6.18.65-1-lts)], [4.6 (Core Profile) Mesa 26.3.1-arch1.3], [4.60]
+Feature level: 3
+Active workarounds: 
+allow_read_only_ancillary_feedback_loop
+Backend feature level: 3
+FEngine feature level: 1
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_opaque_nocc" or Material "base_lit_opaque_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_masked_nocc" or Material "base_lit_masked_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap
+sampler parameters not set in MaterialInstance "base_lit_fade_nocc" or Material "base_lit_fade_nocc":
+[6] clearCoatMap
+[7] clearCoatRoughnessMap
+[8] clearCoatNormalMap

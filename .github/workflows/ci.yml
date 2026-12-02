@@ -1,0 +1,152 @@
+name: PAL
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: archlinux:base-devel
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [debug, release]
+        feature: [headless, desktop]
+    env:
+      XMAKE_ROOT: y
+      MODE: ${{ matrix.mode }}
+      FEATURE: ${{ matrix.feature }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools in the disposable container
+        id: toolchain
+        shell: bash
+        run: |
+          packages=(cmake ninja git)
+          if [[ $FEATURE == desktop ]]; then
+            packages+=(clang libc++ vulkan-headers vulkan-icd-loader vulkan-swrast mesa xorg-server-xvfb xorg-xauth
+              libx11 libxext libxrandr libxcursor libxi libxfixes libxss libxtst libxkbcommon)
+          fi
+          pacman -Sy --needed --noconfirm "${packages[@]}"
+          curl -fLsS --retry 3 -o xmake.tgz https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.tar.gz
+          echo '0e068e76c66dddd87573a31b77f37c8c4ebe7d50b0fb48d507dcb902c77e6cc4  xmake.tgz' | sha256sum -c -
+          mkdir xmake-src
+          tar -xf xmake.tgz --strip-components=1 -C xmake-src
+          (cd xmake-src && ./configure --prefix="$GITHUB_WORKSPACE/.tools/local" && make -j4 && make install)
+          echo "$GITHUB_WORKSPACE/.tools/local/bin" >> "$GITHUB_PATH"
+          if [[ $FEATURE == desktop ]]; then
+            echo "abi=$(pacman -Q clang libc++ glibc | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/cache@v4
+        if: matrix.feature == 'desktop'
+        id: deps
+        with:
+          path: |
+            .deps/filament
+            .deps/sdl
+          key: pal-linux-x86_64-clang-libcxx-${{ steps.toolchain.outputs.abi }}-${{ matrix.feature }}-${{ matrix.mode }}-${{ hashFiles('xmake/dependencies.cmake') }}-v1
+      - if: matrix.feature == 'desktop' && steps.deps.outputs.cache-hit != 'true'
+        run: cmake -P xmake/dependencies.cmake
+      - name: Build, test and package
+        shell: bash
+        run: |
+          set -eu
+          feature=n
+          display=()
+          if [[ $FEATURE == desktop ]]; then
+            feature=y
+            export SDL3_ROOT="$PWD/.deps/sdl" CMAKE_PREFIX_PATH="$PWD/.deps/sdl" LD_LIBRARY_PATH="$PWD/.deps/sdl/lib"
+            export SDL_VIDEO_DRIVER=x11 LIBGL_ALWAYS_SOFTWARE=1
+            display=(xvfb-run -a)
+          fi
+          xmake f -c -y -m "$MODE" --graphics="$feature" --platform_sdl="$feature" --vulkan="$feature"
+          xmake -j4
+          "${display[@]}" xmake test -j1
+          if [[ $FEATURE == desktop ]]; then
+            "${display[@]}" xmake run pal-test-desktop vulkan
+            xmake run pal-test-render vulkan
+          fi
+          xmake install -o sdk
+          "${display[@]}" tests/consumer/verify.sh sdk "$feature" "$feature" "$MODE"
+          toolchain=gcc
+          if [[ $feature == y ]]; then toolchain=clang-libcxx; fi
+          archive="pal-0.1.0-linux-x86_64-$toolchain-$FEATURE-$MODE.tar.gz"
+          tar -czf "$archive" -C sdk .
+          sha256sum "$archive" > "$archive.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pal-linux-x86_64-${{ matrix.feature }}-${{ matrix.mode }}
+          path: pal-*.tar.gz*
+  windows:
+    runs-on: windows-2022
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [debug, release]
+        feature: [headless, desktop]
+    env:
+      MODE: ${{ matrix.mode }}
+      FEATURE: ${{ matrix.feature }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: '3.1.2'
+      - id: toolchain
+        if: matrix.feature == 'desktop'
+        shell: pwsh
+        run: |
+          $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -property installationPath
+          $version = (Get-Content "$vs/VC/Auxiliary/Build/Microsoft.VCToolsVersion.default.txt").Trim()
+          "version=$version" >> $env:GITHUB_OUTPUT
+      - uses: actions/cache@v4
+        if: matrix.feature == 'desktop'
+        id: deps
+        with:
+          path: |
+            .deps/filament
+            .deps/sdl
+            .deps/mesa
+          key: pal-win64-msvc-${{ steps.toolchain.outputs.version }}-${{ matrix.mode }}-mesa26.3.1-${{ hashFiles('xmake/dependencies.cmake') }}-v1
+      - if: matrix.feature == 'desktop' && steps.deps.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          cmake -P xmake/dependencies.cmake
+          Invoke-WebRequest 'https://github.com/pal1000/mesa-dist-win/releases/download/26.3.1/mesa3d-26.3.1-release-msvc.7z' -OutFile .deps/mesa.7z
+          if ((Get-FileHash .deps/mesa.7z).Hash -ne '64e84cf13d67dd354640bf443ed0445e6a83afd06a5729f0750b3744d633b3f1') { throw 'Mesa checksum mismatch' }
+          7z x -y -o.deps/mesa .deps/mesa.7z x64/opengl32.dll x64/libgallium_wgl.dll
+      - name: Build, test and package
+        shell: pwsh
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $flag = 'n'
+          $mesa = ''
+          if ($env:FEATURE -eq 'desktop') {
+            $flag = 'y'
+            $mesa = (Resolve-Path .deps/mesa/x64).Path
+            $env:SDL3_ROOT = (Resolve-Path .deps/sdl).Path
+            $env:PATH = "$env:SDL3_ROOT/bin;$env:PATH"
+            $env:GALLIUM_DRIVER = 'llvmpipe'
+          }
+          xmake f -c -y -p windows -a x64 -m $env:MODE "--graphics=$flag" "--platform_sdl=$flag" --vulkan=n
+          xmake -j4
+          if ($mesa) {
+            $bin = (Get-ChildItem build -Recurse -Filter pal-test-render.exe).DirectoryName
+            Copy-Item "$mesa/*.dll" $bin
+          } else {
+            $vs = & "${env:ProgramFiles(x86)}/Microsoft Visual Studio/Installer/vswhere.exe" -latest -products '*' -property installationPath
+            $dumpbin = (Get-ChildItem "$vs/VC/Tools/MSVC/*/bin/Hostx64/x64/dumpbin.exe" | Select-Object -Last 1).FullName
+            $exe = (Get-ChildItem build -Recurse -Filter pal-example-headless.exe).FullName
+            if ((& $dumpbin /dependents $exe) -match 'SDL3|filament|vulkan|opengl32') { throw 'Unexpected graphics import' }
+          }
+          xmake test -j1
+          xmake install -o sdk
+          ./tests/consumer/verify.ps1 sdk $flag $flag $env:MODE $mesa
+          $archive = "pal-0.1.0-win64-msvc-$env:FEATURE-$env:MODE.zip"
+          Compress-Archive sdk/* $archive
+          $hash = (Get-FileHash $archive).Hash.ToLowerInvariant()
+          "$hash  $archive" | Set-Content "$archive.sha256" -Encoding ascii
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pal-win64-msvc-${{ matrix.feature }}-${{ matrix.mode }}
+          path: pal-*.zip*

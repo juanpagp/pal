@@ -1,0 +1,23 @@
+PAL's own source is distributed under LICENSE.
+
+SDL 3.4.18 is provided by the SDL contributors under the zlib license.
+See licenses/SDL3.txt and https://github.com/libsdl-org/SDL/tree/release-3.4.18.
+
+Filament 1.81.0 is provided by Google and contributors under Apache-2.0.
+See licenses/Filament.txt and https://github.com/google/filament/tree/v1.81.0.
+The graphics SDK contains upstream static libraries, including backend,
+geometry, shader and compression dependencies. Additional upstream notices
+are under licenses/. matc is used on the build host to compile materials.
+
+Xmake 3.1.2 is a build tool, distributed separately under Apache-2.0.
+The build tool and host SDK executables are excluded from PAL installations.
+
+The graphics archives include MikkTSpace by Morten S. Mikkelsen
+(licenses/mikktspace.txt) and Perfetto, copyright The Android Open Source
+Project, under Apache-2.0 (license text in licenses/Filament.txt).
+
+The OBJ importer uses fast_obj 1.3, copyright Richard Knight, under MIT.
+PAL resolves texture paths relative to their declaring MTL. See licenses/fast_obj.txt.
+The San Miguel model and Poly Haven sky have separate terms in examples/san_miguel/README.md.
+PAL reads gltfio's borrowed texture descriptors using the cgltf declarations from
+the same Filament v1.81.0 source release. See licenses/cgltf.txt.

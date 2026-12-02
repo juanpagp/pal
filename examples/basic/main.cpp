@@ -1,0 +1,87 @@
+#include "pal/core/core.h"
+#include <algorithm>
+#include <chrono>
+#include <cmath>
+#include <iostream>
+#include <pal.h>
+
+int main() {
+    using namespace pal;
+    App app({.window = WindowConfig{.title = "PAL demo"}, .renderer = RendererConfig{}});
+    Scene scene{"test"};
+    auto user = scene.createEntity("User");
+    user.transform().position = {0, 0, 5};
+    auto camera = scene.createEntity("Camera");
+    camera.transform().position = {0, 1.6f, 0};
+    camera.addComponent<Camera>().verticalFov = radians({60});
+    if (!scene.setParent(camera, user))
+        return 1;
+    if (!scene.setActiveCamera(camera))
+        return 1;
+    if (auto status = app.setScene(scene); !status) {
+        std::cerr << status.error().message << '\n';
+        return 1;
+    }
+    auto floor = scene.createEntity("Floor");
+    floor.transform().scale = {100, 1, 100};
+    floor.addComponent<MeshRenderer>(mesh::PLANE);
+
+    if (auto status = app.start(); !status) {
+        std::cerr << status.error().message << '\n';
+        return 1;
+    }
+
+    constexpr float moveSpeed = 8;
+    constexpr float lookSensitivity = .0025f;
+    float yaw = 0;
+    float pitch = -.35f;
+    auto lastTime = std::chrono::steady_clock::now();
+
+    while (app.isRunning()) {
+        if (auto status = app.pollEvents(); !status) {
+            std::cerr << status.error().message << '\n';
+            return 1;
+        }
+        if (!app.isRunning())
+            break;
+
+        const auto now = std::chrono::steady_clock::now();
+        const float dt = std::chrono::duration<float>(now - lastTime).count();
+        lastTime = now;
+
+        if (const auto* input = app.input()) {
+            const auto mouse = input->mouseDelta();
+            yaw += mouse.x * lookSensitivity;
+            pitch = std::clamp(pitch - mouse.y * lookSensitivity, -1.55f, 1.55f);
+
+            const float forwardInput = float(input->held(ScanCode::w)) - float(input->held(ScanCode::s));
+            const float rightInput = float(input->held(ScanCode::d)) - float(input->held(ScanCode::a));
+            const float inputLength = std::hypot(forwardInput, rightInput);
+            if (inputLength > 0) {
+                const Vec3 forward{std::sin(yaw), 0, -std::cos(yaw)};
+                const Vec3 right{std::cos(yaw), 0, std::sin(yaw)};
+                user.transform().position +=
+                    (forward * (forwardInput / inputLength) + right * (rightInput / inputLength)) *
+                    (moveSpeed * dt);
+            }
+            if (input->held(ScanCode::space))
+                user.transform().position.y += moveSpeed * dt;
+            if (input->held(ScanCode::leftShift) || input->held(ScanCode::rightShift))
+                user.transform().position.y -= moveSpeed * dt;
+        }
+
+        const Vec3 forward{std::sin(yaw) * std::cos(pitch), std::sin(pitch),
+                           -std::cos(yaw) * std::cos(pitch)};
+        if (!user.transform().lookAt(user.transform().position + forward))
+            return 1;
+
+        if (auto status = app.updateScene(dt); !status) {
+            std::cerr << status.error().message << '\n';
+            return 1;
+        }
+        if (auto status = app.render(); !status) {
+            std::cerr << status.error().message << '\n';
+            return 1;
+        }
+    }
+}
