@@ -20,19 +20,19 @@ Mirror::Mirror(f::Engine& e, Resources& resources)
     view_->setScene(scene_.get());
     view_->setCamera(camera_);
 
-    view_->setPostProcessingEnabled(true);
     view_->setShadowingEnabled(true);
+    view_->setShadowType(f::View::ShadowType::PCF);
 
-    // Soft shadows
-    view_->setShadowType(f::View::ShadowType::PCSS);
-
-    // Ambient occlusion
     f::View::AmbientOcclusionOptions ao{};
+
     ao.enabled = true;
-    ao.radius = 0.5f;
-    ao.intensity = 1.0f;
-    ao.bentNormals = true;
+    ao.radius = 0.6f;
+    ao.power = 1.5f;
+    ao.intensity = 1.5f;
+    ao.resolution = 0.5f;
     ao.quality = f::View::QualityLevel::HIGH;
+    ao.bentNormals = true;
+
     view_->setAmbientOcclusionOptions(ao);
 
     // Bloom
@@ -48,7 +48,7 @@ Mirror::Mirror(f::Engine& e, Resources& resources)
 
     // Screen-space reflections
     f::View::ScreenSpaceReflectionsOptions ssr{};
-    ssr.enabled = true;
+    ssr.enabled = false;
     view_->setScreenSpaceReflectionsOptions(ssr);
 
     // HDR quality
@@ -163,9 +163,25 @@ Status Mirror::syncEntity(Entity e) {
         if (type) {
             LM::ShadowOptions shadows{};
 
-            shadows.mapSize = 2048;
-            shadows.shadowFar = 60.0f;
+            // Start with a single high-resolution shadow map.
+            shadows.mapSize = 4096;
+            shadows.shadowCascades = 1;
+            shadows.shadowFar = 25.0f;
+
+            // Disable additional screen-space shadowing.
             shadows.screenSpaceContactShadows = true;
+
+            // Shadow bias.
+            shadows.constantBias = 0.002f;
+            shadows.normalBias = 0.5f;
+
+            // Rasterization bias.
+            shadows.polygonOffsetConstant = 0.5f;
+            shadows.polygonOffsetSlope = 2.0f;
+
+            // Disable perspective shadow-map warping.
+            shadows.lispsm = false;
+            shadows.stable = true;
 
             if (sun) {
                 shadows.shadowCascades = 4;

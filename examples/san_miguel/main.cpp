@@ -40,7 +40,12 @@ int main() {
     auto sun = scene.createEntity("Sun");
     if (!sun.transform().lookAt({.5f, -1, .3f}))
         return 1;
-    sun.addComponent<DirectionalLight>().intensity = 100000.0f;
+    auto& sunlight = sun.addComponent<DirectionalLight>();
+
+    sunlight.intensity = 80000.0f;
+    sunlight.color = {1.0f, 0.93f, 0.80f, 1.0f};
+
+    sun.transform().lookAt({1.0f, -0.65f, 0.4f});
     constexpr float moveSpeed = 4;
     constexpr float lookSensitivity = .0025f;
     float yaw = 2.03f; // Face across the courtyard from its west side.
