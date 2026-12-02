@@ -19,7 +19,42 @@ Mirror::Mirror(f::Engine& e, Resources& resources)
       cameraId_(e.getEntityManager().create()), camera_(e.createCamera(cameraId_)) {
     view_->setScene(scene_.get());
     view_->setCamera(camera_);
-    view_->setPostProcessingEnabled(false);
+
+    view_->setPostProcessingEnabled(true);
+    view_->setShadowingEnabled(true);
+
+    // Soft shadows
+    view_->setShadowType(f::View::ShadowType::PCSS);
+
+    // Ambient occlusion
+    f::View::AmbientOcclusionOptions ao{};
+    ao.enabled = true;
+    ao.radius = 0.5f;
+    ao.intensity = 1.0f;
+    ao.bentNormals = true;
+    ao.quality = f::View::QualityLevel::HIGH;
+    view_->setAmbientOcclusionOptions(ao);
+
+    // Bloom
+    f::View::BloomOptions bloom{};
+    bloom.enabled = true;
+    bloom.strength = 0.08f;
+    view_->setBloomOptions(bloom);
+
+    // Temporal anti-aliasing
+    f::View::TemporalAntiAliasingOptions taa{};
+    taa.enabled = true;
+    view_->setTemporalAntiAliasingOptions(taa);
+
+    // Screen-space reflections
+    f::View::ScreenSpaceReflectionsOptions ssr{};
+    ssr.enabled = true;
+    view_->setScreenSpaceReflectionsOptions(ssr);
+
+    // HDR quality
+    f::View::RenderQuality quality{};
+    quality.hdrColorBuffer = f::View::QualityLevel::HIGH;
+    view_->setRenderQuality(quality);
 }
 void Mirror::erase(Entry& entry) {
     entry.placement.reset();
@@ -100,6 +135,9 @@ Status Mirror::syncEntity(Entity e) {
                               .geometry(0, RM::PrimitiveType::TRIANGLES, geometry->vertices.get(),
                                         geometry->indices.get())
                               .material(0, material->instance.get())
+                              .castShadows(true)
+                              .receiveShadows(true)
+                              .screenSpaceContactShadows(true)
                               .build(engine_, entry.id);
             if (result != RM::Builder::Success)
                 return failure("Cannot create renderable");
@@ -121,8 +159,25 @@ Status Mirror::syncEntity(Entity e) {
     if (type != entry.light) {
         lights.destroy(entry.id);
         entry.light.reset();
-        if (type && LM::Builder(*type).build(engine_, entry.id) != LM::Builder::Success)
-            return failure("Cannot create light");
+
+        if (type) {
+            LM::ShadowOptions shadows{};
+
+            shadows.mapSize = 2048;
+            shadows.shadowFar = 60.0f;
+            shadows.screenSpaceContactShadows = true;
+
+            if (sun) {
+                shadows.shadowCascades = 4;
+            }
+
+            auto result =
+                LM::Builder(*type).castShadows(true).shadowOptions(shadows).build(engine_, entry.id);
+
+            if (result != LM::Builder::Success)
+                return failure("Cannot create light");
+        }
+
         entry.light = type;
     }
     if (type) {
@@ -183,7 +238,11 @@ Status Mirror::prepare(const RenderView& desc, Viewport viewport, f::Skybox* sky
         camera_->setProjection(degrees(c.verticalFov).value, aspect, c.nearPlane, c.farPlane);
     }
     camera_->setModelMatrix(convert(camera->worldTransform()));
-    camera_->setExposure(desc.exposure);
+    camera_->setExposure(8.0f,          // Aperture (f/8)
+                         1.0f / 250.0f, // Shutter speed
+                         100.0f         // ISO
+    );
+
     for (auto& [_, entry] : entries_)
         entry.seen = false;
     Status result;

@@ -8,6 +8,7 @@
 #include <gltfio/ResourceLoader.h>
 #include <gltfio/materials/uberarchive.h>
 #include <unordered_map>
+#include <filament/RenderableManager.h>
 
 namespace pal::gpu {
 Result<ModelHandle> Resources::loadModel(const std::filesystem::path& path) {
@@ -207,8 +208,27 @@ Placement::Placement(std::shared_ptr<Model> model, size_t slot, f::Engine& engin
     : model_(std::move(model)), engine_(engine), scene_(scene), slot_(slot) {
     auto* obj = model_->instances[slot_].object;
     auto& tm = engine_.getTransformManager();
+
     tm.setParent(tm.getInstance(obj->getRoot()), tm.getInstance(parent));
-    scene_.addEntities(obj->getEntities(), obj->getEntityCount());
+
+    // Configure shadows on all imported renderables.
+    auto& rm = engine_.getRenderableManager();
+
+    const auto* entities = obj->getEntities();
+    const auto count = obj->getEntityCount();
+
+    for (size_t i = 0; i < count; ++i) {
+        auto instance = rm.getInstance(entities[i]);
+
+        if (!instance)
+            continue;
+
+        rm.setCastShadows(instance, true);
+        rm.setReceiveShadows(instance, true);
+        rm.setScreenSpaceContactShadows(instance, true);
+    }
+
+    scene_.addEntities(entities, count);
     model_->instances[slot_].used = true;
 }
 Placement::~Placement() {

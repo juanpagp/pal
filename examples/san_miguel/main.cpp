@@ -27,7 +27,7 @@ int main() {
     }
 
     auto& device = *app.renderer();
-    if (auto sky = device.setEnvironment("sky/sky_skybox.ktx", "sky/sky_ibl.ktx", 1.f); !sky) {
+    if (auto sky = device.setEnvironment("sky/sky_skybox.ktx", "sky/sky_ibl.ktx", 15000.0f); !sky) {
         std::cerr << sky.error().message << '\n';
         return 1;
     }
@@ -40,8 +40,8 @@ int main() {
     auto sun = scene.createEntity("Sun");
     if (!sun.transform().lookAt({.5f, -1, .3f}))
         return 1;
-    sun.addComponent<DirectionalLight>().intensity = 2;
-    constexpr float moveSpeed = 8;
+    sun.addComponent<DirectionalLight>().intensity = 100000.0f;
+    constexpr float moveSpeed = 4;
     constexpr float lookSensitivity = .0025f;
     float yaw = 2.03f; // Face across the courtyard from its west side.
     float pitch = 0;
